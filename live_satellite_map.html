@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Interactive Satellite Map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<style>
+#map { width: 100%; height: 100vh; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+var map = L.map('map').setView([0, 0], 2);
+
+// Satellite tile layer
+L.tileLayer('https://{s}.google.com/vt/lyrs=s&x={x}&y={y}&z={z}', {{
+    maxZoom: 20,
+    subdomains:['mt0','mt1','mt2','mt3']
+}}).addTo(map);
+
+var markers = [];
+L.marker([22.3660429, 91.3808888]).addTo(map).bindPopup('Location');
+L.marker([22.3709782, 91.3784199]).addTo(map).bindPopup('Location');
+L.marker([22.3705217, 91.3790092]).addTo(map).bindPopup('Location');
+L.marker([22.3698485, 91.3803399]).addTo(map).bindPopup('Location');
+L.marker([22.3690635, 91.3802091]).addTo(map).bindPopup('Location');
+L.marker([22.3692141, 91.3792144]).addTo(map).bindPopup('Location');
+L.marker([22.3698739, 91.3789085]).addTo(map).bindPopup('Location');
+L.marker([22.37, 91.3811275]).addTo(map).bindPopup('Location');
+L.marker([22.3695132, 91.3795991]).addTo(map).bindPopup('Location');
+L.marker([22.3683432, 91.3804099]).addTo(map).bindPopup('Location');
+L.marker([22.3685667, 91.3810133]).addTo(map).bindPopup('Location');
+L.marker([22.3672803, 91.3803822]).addTo(map).bindPopup('Location');
+L.marker([22.3678617, 91.382345]).addTo(map).bindPopup('Location');
+L.marker([22.3664836, 91.3812129]).addTo(map).bindPopup('Location');
+L.marker([22.3662422, 91.380952]).addTo(map).bindPopup('Location');
+L.marker([22.3660367, 91.3815]).addTo(map).bindPopup('Location');
+L.marker([22.365318, 91.3815937]).addTo(map).bindPopup('Location');
+L.marker([22.3681152, 91.3788216]).addTo(map).bindPopup('Location');
+L.marker([22.3658665, 91.382971]).addTo(map).bindPopup('Location');
+L.marker([22.3685985, 91.3825403]).addTo(map).bindPopup('Location');
+L.marker([22.3686386, 91.3825276]).addTo(map).bindPopup('Location');
+L.marker([22.3672602, 91.3834096]).addTo(map).bindPopup('Location');
+L.marker([22.3673681, 91.3821822]).addTo(map).bindPopup('Location');
+L.marker([22.3670815, 91.3844085]).addTo(map).bindPopup('Location');
+L.marker([22.3712128, 91.3888499]).addTo(map).bindPopup('Location');
+L.marker([22.3679864, 91.3787298]).addTo(map).bindPopup('Location');
+L.marker([22.3705732, 91.3811426]).addTo(map).bindPopup('Location');
+L.marker([22.3686126, 91.382938]).addTo(map).bindPopup('Location');
+L.marker([22.3663931, 91.3829911]).addTo(map).bindPopup('Location');
+L.marker([22.3654786, 91.379807]).addTo(map).bindPopup('Location');
+L.marker([22.3661033, 91.3810325]).addTo(map).bindPopup('Location');
+L.marker([22.3721132, 91.3796577]).addTo(map).bindPopup('Location');
+L.marker([22.3710595, 91.3793082]).addTo(map).bindPopup('Location');
+L.marker([22.3709254, 91.3802984]).addTo(map).bindPopup('Location');
+L.marker([22.3700819, 91.3794641]).addTo(map).bindPopup('Location');
+L.marker([22.37081, 91.3805839]).addTo(map).bindPopup('Location');
+L.marker([22.3706605, 91.380026]).addTo(map).bindPopup('Location');
+L.marker([22.3696728, 91.3803552]).addTo(map).bindPopup('Location');
+L.marker([22.3696558, 91.3802087]).addTo(map).bindPopup('Location');
+L.marker([22.3686134, 91.38037]).addTo(map).bindPopup('Location');
+L.marker([22.3687682, 91.3826552]).addTo(map).bindPopup('Location');
+L.marker([22.3690987, 91.379333]).addTo(map).bindPopup('Location');
+L.marker([22.3679491, 91.3813483]).addTo(map).bindPopup('Location');
+L.marker([22.3675922, 91.3808215]).addTo(map).bindPopup('Location');
+L.marker([22.3664817, 91.381437]).addTo(map).bindPopup('Location');
+L.marker([22.3672845, 91.3820981]).addTo(map).bindPopup('Location');
+L.marker([22.3658589, 91.3815503]).addTo(map).bindPopup('Location');
+L.marker([22.3690472, 91.381052]).addTo(map).bindPopup('Location');
+L.marker([22.3653664, 91.3802378]).addTo(map).bindPopup('Location');
+L.marker([22.3652652, 91.3815667]).addTo(map).bindPopup('Location');
+L.marker([22.3659321, 91.3831704]).addTo(map).bindPopup('Location');
+L.marker([22.3690961, 91.3796346]).addTo(map).bindPopup('Location');
+L.marker([22.3674036, 91.3825107]).addTo(map).bindPopup('Location');
+L.marker([22.3690961, 91.3796346]).addTo(map).bindPopup('Location');
+L.marker([22.3679634, 91.3814442]).addTo(map).bindPopup('Location');
+L.marker([22.3687609, 91.3832433]).addTo(map).bindPopup('Location');
+L.marker([22.3704254, 91.3910207]).addTo(map).bindPopup('Location');
+
+</script>
+</body>
+</html>
